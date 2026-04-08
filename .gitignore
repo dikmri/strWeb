@@ -1,0 +1,8 @@
+/build
+/dist
+__pycache__
+.claude
+.pytest_cache
+*.ico
+memo.md
+*.spec
