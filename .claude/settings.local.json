@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip list:*)",
+      "Bash(pip install:*)",
+      "Read(//d d:/ai_coding/**)",
+      "Bash(python -m pytest test_strWeb.py -v)",
+      "Bash(pyinstaller --onefile --windowed --name strWeb strWeb.py)",
+      "Bash(python -m pytest test_strWeb.py -q)"
+    ]
+  }
+}
